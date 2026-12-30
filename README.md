@@ -2,7 +2,7 @@
 
 A lightweight AI agent that scores inbound leads on **fit** (ICP match) and **intent** (behavioural/engagement signals), then outputs a routing decision — self-serve, SDR-assisted, or AE-owned.
 
-This mirrors the signal-triggered routing agent I built in production at Speechmatics: ingest signals → score against an ICP model → route with an AI-generated account brief.
+This mirrors the signal-triggered routing agent I built in production: ingest signals → score against an ICP model → route with an AI-generated account brief.
 
 ## What it does
 
