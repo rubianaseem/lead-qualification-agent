@@ -1,3 +1,5 @@
+> This project now lives in https://github.com/rubianaseem/gtm-engineering
+
 # Lead Qualification Agent
 
 A lightweight AI agent that scores inbound leads on **fit** (ICP match) and **intent** (behavioural/engagement signals), then outputs a routing decision — self-serve, SDR-assisted, or AE-owned.
